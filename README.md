@@ -1,0 +1,5 @@
+Disclaimer: This script uses a personal Discord token (self-botting), which violates Discord's Terms of Service and can get your account banned. Use this entirely at your own risk.
+To use this summarizer, you must already have Ollama installed on your machine along with the specific LLM model you want to run. I recommend using llama3.1, as it is fast and works great for summarizing chat logs.
+Before running the script, paste your Discord token and target channel ID into the variables at the top of the file. If you decide to use a different model instead of llama3.1Disclaimer: This script uses a personal Discord token (self-botting), which violates Discord's Terms of Service and can get your account banned. Use this entirely at your own risk.
+To use this summarizer, you must already have Ollama installed on your machine along with the specific LLM model you want to run. I recommend using llama3.1, as it is fast and works great for summarizing chat logs.
+Before running the script, paste your Discord token and target channel ID into the variables at the top of the file. If you decide to use a different model instead of llama3.1
